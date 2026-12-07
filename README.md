@@ -48,6 +48,3 @@ Planning. Build order:
 4. Laya news path
 5. Gateway, auth and monitoring
 
-## Run
-
-Not available yet. Once built: `docker compose up`.
