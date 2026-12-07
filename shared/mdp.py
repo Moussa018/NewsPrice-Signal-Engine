@@ -44,7 +44,6 @@ class TradingEnv:
             self.pos = 1
         elif action == SELL:
             self.pos = 0
-        # Position held while the next return is realised (SELL exits before it).
         pnl = self.pos * float(self.returns[self.t])
         reward = pnl - self.fee * trade - self.risk_aversion * pnl ** 2
         self.t += 1
